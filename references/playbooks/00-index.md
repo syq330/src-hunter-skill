@@ -21,8 +21,8 @@
 | 🟠 P1 | `sqli.md` | 27,732 个真实案例提炼，含高频参数频率表 |
 | 🟠 P1 | `ssrf-cache-host/00-index.md` | 内网探测 + 云元数据 + Host header / 缓存投毒 |
 | 🟡 P1/P2 | `api-rest/00-index.md` | BOLA / Mass Assignment / 速率 / CORS |
-| 🟡 P1/P2 | `graphql.md` | Introspection / 嵌套 IDOR / DoS |
-| 🟡 P2 | `race-conditions.md` | 优惠券双花 / 余额超扣 / 限额绕过 |
+| 🟡 P1/P2 | `graphql.md` | Introspection 逆向 / 字段级与 node 越权 / 别名批量 / 订阅与上传 |
+| 🟡 P2 | `race-conditions.md` | 单包攻击 / 四类竞态模型 / 余额券双花 / 账本核验 |
 | 🟡 P2 | `xss/00-index.md` | 7,532 真实案例，上下文绕过表 |
 | 🟡 P2 | `http-smuggling.md` | CL.TE / TE.CL / H2→H1 |
 | 🟡 P2 | `mobile.md` | 安卓导出组件 / Intent / WebView / Pinning |
